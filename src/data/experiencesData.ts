@@ -36,7 +36,7 @@ export const experiencesData: Experience[] = [
     year: "2025",
     works: [
       {
-        name: "Freelance Full-Stack Developer",
+        name: "Freelance Full Stack Developer",
         company: "Euro Sports & Bar",
         desc: "Built a complete sports court booking platform using React for the frontend and Laravel for the backend.",
       },
@@ -47,7 +47,7 @@ export const experiencesData: Experience[] = [
     year: "2026",
     works: [
       {
-        name: "Freelance Full-Stack Developer",
+        name: "Freelance Full Stack Developer",
         company: "Diocese of União da Vitória",
         desc: "Developed an event registration platform with online registration, Pix payments, and an admin dashboard using React and Laravel.",
       },
@@ -58,9 +58,9 @@ export const experiencesData: Experience[] = [
     year: "2026",
     works: [
       {
-        name: "QA Automation Intern",
-        company: "Baston Aerosóis",
-        desc: "Working in Quality Assurance, contributing to software testing and process automation, data analysis and validation using SQL, and bug identification to improve system quality and reliability.",
+        name: "Full Stack Developer",
+        company: "Baston Aerosols",
+        desc: "Developing internal applications, REST APIs and SQL Server integrations, building automation workflows and AI-powered solutions to optimize business processes and support data-driven decision-making.",
       },
     ],
   },

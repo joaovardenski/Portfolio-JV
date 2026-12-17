@@ -78,3 +78,11 @@ Cada projeto está em uma pasta separada, com seu próprio README explicando:
     como rodar localmente
 
 Sinta-se à vontade para explorar!
+   tecnologias
+    como rodar localmente
+
+Sinta-se à vontade para explorar!
+   tecnologias
+    como rodar localmente
+
+Sinta-se à vontade para explorar!
